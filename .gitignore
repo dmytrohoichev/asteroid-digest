@@ -1,0 +1,5 @@
+.env
+lesson3.ipynb
+.ipynb_checkpoints/
+__pycache__/
+.vscode/
